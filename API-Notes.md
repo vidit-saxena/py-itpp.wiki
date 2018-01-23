@@ -1,0 +1,1 @@
+IT++ Array class: Array is a template class, which is not supported in Python. However, py-itpp contains wrapper to the Array class along with a few pre-defined array types in Array.cpp (double, int, std::complex < double >), and new types may be defined in a similar manner. Note that py-itpp needs to be rebuilt every time a new Array type is added.
