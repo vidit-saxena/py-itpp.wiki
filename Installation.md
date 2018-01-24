@@ -39,3 +39,5 @@ Add py-itpp library to python path
 ## Validate  
 Run one or more examples
 > python examples/ber_over_awgn_channel.py
+
+You can also try one of the usage examples: https://github.com/vidits-kth/py-itpp/wiki/Usage-Examples
