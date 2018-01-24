@@ -2,3 +2,6 @@
   
   
 py-itpp mimics the IT++ API, and as such the original documentation should suffice for documentation of the modules, functions, and data structures: http://itpp.sourceforge.net/4.3.1/modules.html.
+
+Some projects that use py-itpp:  
+https://github.com/vidits-kth/py-radio-autoencoder  
