@@ -1,5 +1,3 @@
-# Installation
-  
 ## Prerequisites:
   
 IT++ (shared mode): http://itpp.sourceforge.net/4.3.1/installation.html  
