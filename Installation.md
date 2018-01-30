@@ -4,7 +4,8 @@ Because installing these libraries can sometimes be confusing, a minimum set of 
 **IT++** (shared mode):  
 http://itpp.sourceforge.net/4.3.1/installation.html  
   
-> Download the latest release tarball  
+> Install  [BLAS](http://www.netlib.org/blas/), [LAPACK](http://www.netlib.org/lapack/) and [FFTW](http://www.fftw.org/) in shared mode  
+> Download the latest IT++ release tarball  
 > $ tar -xf itpp-\<version\>.tar.gz  
 > $ cd itpp-\<version\>/  
 > $ mkdir build  
