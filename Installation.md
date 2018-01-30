@@ -32,7 +32,7 @@ Add the libraries to path
 Clone the py-itpp repo  
 > $ git clone https://github.com/vidits-kth/py-itpp.git  
 > $ cd py-itpp  
-> $ make install
+> $ make install  
 py-itpp will get built under lib/gcc/  
 
 Add py-itpp library to python path  
