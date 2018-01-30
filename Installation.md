@@ -36,7 +36,7 @@ Clone the py-itpp repo
 py-itpp will get built under lib/gcc/  
 
 Add py-itpp library to python path  
-> $ export PYTHONPATH=$PYTHONPATH:/\<path_to_itpp_dir\>/lib/gcc  
+> $ export PYTHONPATH=$PYTHONPATH:/\<path_to_py-itpp_dir\>/lib/gcc  
 
 ## Validate  
 Run one or more examples
