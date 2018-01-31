@@ -1,11 +1,12 @@
-## Prerequisites:  
+## Prerequisites  
 Because installing these libraries can sometimes be confusing, a minimum set of commands that have been tested to work are also provided. Try them without any guarantees.  
 
-**IT++** (shared mode):  
-http://itpp.sourceforge.net/4.3.1/installation.html  
+### IT++
   
-> Install  [BLAS](http://www.netlib.org/blas/), [LAPACK](http://www.netlib.org/lapack/) and [FFTW](http://www.fftw.org/) in shared mode  
-> Download the latest IT++ release tarball  
+Install  [BLAS](http://www.netlib.org/blas/), [LAPACK](http://www.netlib.org/lapack/) and [FFTW](http://www.fftw.org/) in shared mode  
+> $ sudo apt-get install libblas-* liblapack-* libfftw-*  
+
+Download the latest IT++ release tarball: [IT++ download page](https://sourceforge.net/projects/itpp/files/)  
 > $ tar -xf itpp-\<version\>.tar.gz  
 > $ cd itpp-\<version\>/  
 > $ mkdir build  
@@ -14,21 +15,23 @@ http://itpp.sourceforge.net/4.3.1/installation.html
 > $ make  
 > $ make install  
   
-**Boost.Python**: 
-http://www.boost.org/doc/libs/1_66_0/libs/python/doc/html/building/installing_boost_python_on_your_.html  
-  
-> $ Download the latest release tarball  
+### Boost.Python
+Install Python and Numpy  
+> sudo apt-get install python-dev python-numpy  
+
+Download the latest release tarball: [Boost download page](http://www.boost.org/users/download/)  
 > $ tar -xf boost_\<version\>.tar.gz  
 > $ cd boost_\<version\>/  
 > $ ./bootstrap.sh  
 > $ sudo ./b2 install --with-python  
   
+### Path
 By default, both IT++ and Boost.Python are installed in the /usr/local/lib directory. If you choose to install in any other directory, remember to add their location to the PATH environment variable.  
   
 Add the libraries to path  
 > $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
   
-## Install:  
+## Installation   
 Clone the py-itpp repo  
 > $ git clone https://github.com/vidits-kth/py-itpp.git  
 > $ cd py-itpp  
