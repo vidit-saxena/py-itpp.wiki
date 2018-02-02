@@ -13,7 +13,7 @@ Download the latest IT++ release tarball: [IT++ download page](https://sourcefor
 > $ cd build  
 > $ cmake ..  
 > $ make  
-> $ make install  
+> $ sudo make install  
   
 ### Boost.Python
 Install Python and Numpy  
