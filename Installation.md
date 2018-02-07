@@ -1,3 +1,9 @@
+# Quick install  
+All the prerequisites and the py-itpp library can be installed by running the install.sh script:  
+1. git clone the repository  
+2. Run install.sh  
+
+# Step-by-step installation
 ## Prerequisites  
 Because installing these libraries can sometimes be confusing, a minimum set of commands that have been tested to work are also provided. Try them without any guarantees.  
 
