@@ -1,16 +1,19 @@
 # Quick install  
-All the prerequisites can be installed by:  
-1. git clone the repository  
-2. Run install_prerequisites.sh  
+Clone the repo and install the prerequisites:  
+> git clone https://github.com/vidits-kth/py-itpp.git  
+> cd py-itpp  
+> ./install_prerequisites.sh  
 
 Install py-itpp:  
-1. cd <path_to_py-itpp_dir>  
-2. make install
+> cd <path_to_py-itpp_dir>  
+> make install
 
-Add py-itpp lib to python path  
-3. echo export PYTHONPATH=$PYTHONPATH:/<path_to_py-itpp_dir>/lib/gcc >> ~/.bashrc  
+Add py-itpp lib to python path:  
+> echo export PYTHONPATH=$PYTHONPATH:/<path_to_py-itpp_dir>/lib/gcc >> ~/.bashrc  
 
-# Step-by-step installation
+Close the shell and open a new one.
+
+# Step-by-step install
 ## Prerequisites  
 Because installing these libraries can sometimes be confusing, a minimum set of commands that have been tested to work are also provided. Try them without any guarantees.  
 
