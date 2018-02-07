@@ -1,7 +1,14 @@
 # Quick install  
-All the prerequisites and the py-itpp library can be installed by running the install.sh script:  
+All the prerequisites can be installed by:  
 1. git clone the repository  
-2. Run install.sh  
+2. Run install_prerequisites.sh  
+
+Install py-itpp:  
+1. cd <path_to_py-itpp_dir>  
+2. make install
+
+Add py-itpp lib to python path  
+3. echo export PYTHONPATH=$PYTHONPATH:/<path_to_py-itpp_dir>/lib/gcc >> ~/.bashrc  
 
 # Step-by-step installation
 ## Prerequisites  
@@ -41,14 +48,16 @@ Add the libraries to path
 Clone the py-itpp repo  
 > $ git clone https://github.com/vidits-kth/py-itpp.git  
 > $ cd py-itpp  
-> $ make install  
+> $ make install   
+
 py-itpp will get built under lib/gcc/  
 
 Add py-itpp library to python path  
 > $ export PYTHONPATH=$PYTHONPATH:/\<path_to_py-itpp_dir\>/lib/gcc  
 
-## Validate  
+# Validate  
 Run one or more examples
 > $ python examples/ber_over_awgn_channel.py
 
-You can also try one of the usage examples: https://github.com/vidits-kth/py-itpp/wiki/Usage-Examples
+You can also try one of the usage examples: https://github.com/vidits-kth/py-itpp/wiki/Usage-Examples  
+An example jupyter notebook is provided under py-itpp/examples/jupyter_nb  
