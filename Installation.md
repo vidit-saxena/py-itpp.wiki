@@ -11,7 +11,7 @@ Install py-itpp:
 Add py-itpp lib to python path:  
 > echo export PYTHONPATH=$PYTHONPATH:/<path_to_py-itpp_dir>/lib/gcc >> ~/.bashrc  
 
-Close the shell and open a new one.
+Close the shell and open a new one, then validate that everything works fine (see below).
 
 # Step-by-step install
 ## Prerequisites  
