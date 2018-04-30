@@ -1,3 +1,5 @@
+py-itpp depends on the ITPP and Boost.Python libraries. Below you will find instructions to install these libraries and then install py-itpp.
+
 # Quick install  
 Clone the repo and install the prerequisites:  
 > git clone https://github.com/vidits-kth/py-itpp.git  
@@ -47,7 +49,7 @@ By default, both IT++ and Boost.Python are installed in the /usr/local/lib direc
 Add the libraries to path  
 > $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
   
-## Installation   
+## py-itpp
 Clone the py-itpp repo  
 > $ git clone https://github.com/vidits-kth/py-itpp.git  
 > $ cd py-itpp  
