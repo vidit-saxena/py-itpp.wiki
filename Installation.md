@@ -15,7 +15,7 @@ Add py-itpp lib to python path:
 Close the shell and open a new one, then validate that everything works fine:  
 Open a Python shell and import py-itpp  
 > $ python  
-> $ (python shell) > import py_itpp as pyp(see below).  
+> $ > import py_itpp as pyp  
 
 # Step-by-step install
 ## Prerequisites  
