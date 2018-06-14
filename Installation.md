@@ -12,7 +12,10 @@ Install py-itpp:
 Add py-itpp lib to python path:  
 > echo export PYTHONPATH=$PYTHONPATH:/<path_to_py-itpp_dir>/lib/gcc> > ~/.bashrc  
 
-Close the shell and open a new one, then validate that everything works fine (see below).
+Close the shell and open a new one, then validate that everything works fine:  
+Open a Python shell and import py-itpp  
+> $ python  
+> $ (python shell) > import py_itpp as pyp(see below).  
 
 # Step-by-step install
 ## Prerequisites  
@@ -65,4 +68,3 @@ Open a Python shell and import py-itpp
 > $ (python shell) > import py_itpp as pyp
 
 You can also try one of the usage examples: https://github.com/vidits-kth/py-itpp/wiki/Usage-Examples  
-An example jupyter notebook is provided under py-itpp/examples/jupyter_nb  
