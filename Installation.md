@@ -60,8 +60,9 @@ Add py-itpp library to python path
 > $ export PYTHONPATH=$PYTHONPATH:/\<path_to_py-itpp_dir\>/lib/gcc  
 
 # Validate  
-Run one or more examples
-> $ python examples/ber_over_awgn_channel.py
+Open a Python shell and import py-itpp
+> $ python
+> $ (python shell) > import py_itpp as pyp
 
 You can also try one of the usage examples: https://github.com/vidits-kth/py-itpp/wiki/Usage-Examples  
 An example jupyter notebook is provided under py-itpp/examples/jupyter_nb  
