@@ -4,7 +4,9 @@ py-itpp depends on the ITPP and Boost.Python libraries. Below you will find inst
 Clone the repo and install the prerequisites:  
 > git clone https://github.com/vidits-kth/py-itpp.git  
 > cd py-itpp  
-> ./install_prerequisites.sh  
+> ./install_prerequisites.sh  OR ./install_prerequisites_python3.sh  
+
+If you are installing the Python3 version (recommended), check the notes in install_prerequisites_python3.sh.  
 
 Install py-itpp:  
 > make install
