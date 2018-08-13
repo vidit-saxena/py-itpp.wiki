@@ -32,8 +32,8 @@ Close the terminal and open a new one.
 
 ## Usage
 ```python
-import py_itpp as pyp
-a = pyp.vec('0:10:100')
+import itpp
+a = itpp.vec('0:10:100')
 print(a)  
 ```
 You can also try one of the usage examples: https://github.com/vidits-kth/py-itpp/wiki/Usage-Examples  
