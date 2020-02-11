@@ -1,5 +1,0 @@
-**py-itpp** is a Python library for signal processing and communications research. It is developed as a set of lightweight wrappers over the IT++ library (which is written in C++). The wrappers use Boost.Python extensively and compile to a shared library that can be imported into Python. The py-itpp data structures can be easily converted to Numpy ndarrays for further processing and plotting. In addition to fast prototyping for signal processing and communications research, py-itpp is motivated by research into machine learning for communication systems.  
-  
-  
-py-itpp mimics the IT++ API, and as such the wrapper API should exactly follow the IT++ interface: http://itpp.sourceforge.net/4.3.1/modules.html.
-
