@@ -3,5 +3,3 @@
   
 py-itpp mimics the IT++ API, and as such the wrapper API should exactly follow the IT++ interface: http://itpp.sourceforge.net/4.3.1/modules.html.
 
-Some projects that use py-itpp:  
-https://github.com/vidits-kth/py-radio-autoencoder  
